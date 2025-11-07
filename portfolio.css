@@ -1,0 +1,227 @@
+body{
+    margin: 0%;
+}
+nav{
+    background-color: white;
+    width: 1530px;
+    height: 80px;
+    box-shadow: 0px 5px 10px grey;
+    position: sticky;
+    top: 0%;
+}
+.a{
+    color: rgb(74, 72, 72);
+    font-size: xx-large;
+    margin-top: 0%;
+    padding: 20px;
+}
+.b{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-weight: 500;
+}
+.c{
+    border-radius: 30px;
+    padding: 20px;
+    font-size: 22px;
+    color: white;
+    background-color:rgba(0, 153, 224, 0.874); 
+}
+.c:hover{
+    background-color: rgba(0, 153, 224, 0.874);
+    color:rgba(0, 153, 224, 0.874);
+    cursor: pointer;
+    translate:0px -10px 15px;   
+}
+img{
+    float:right;
+    position: relative;
+    right: 350px;
+    top: 100px;
+}
+.d{
+   padding-top: 80px;
+   padding-left: 500px;
+}
+.w{
+    padding-left: 500px;
+}
+.e{
+    box-shadow: 0px 1px 20px grey;
+    width:1530px;
+    height: 2700px;
+}
+.f{
+    border: 1px solid rgb(91, 91, 91);
+    width: 1200px;
+    height:600px;
+    background-color: rgb(249, 247, 247);
+    box-shadow: 0px 1px 8px grey;
+}
+#g1{
+    font-size: xxx-large;
+    color: rgb(76, 74, 74) ;
+    padding-top: 100px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#g2{
+    font-size: xxx-large;
+    color: rgb(76, 74, 74) ;
+    padding-top: 100px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#g3{
+    font-size: xxx-large;
+    color: rgb(76, 74, 74) ;
+    padding-top: 100px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#g4{
+    font-size: xxx-large;
+    color: rgb(76, 74, 74) ;
+    padding-top: 100px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.h{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.j{
+    text-decoration: none;
+}
+.i{
+    border: 1px solid rgb(76, 74, 74);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 0px grey;
+    color:rgba(0, 153, 224, 0.874);
+    font-size: 22px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.i:hover{
+    background-color:rgba(0, 153, 224, 0.874) ;
+    color: white;
+    cursor: pointer;
+    translate:0px -10px 15px;
+}
+.k{
+    border: 1px solid white;
+    width: 1150px;
+    height: 100px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+#l{
+    margin-top: 30px;
+}
+.n1:hover{
+    background-color:white;
+    color:black;
+    cursor: pointer;
+    translate:0px -10px 15px;   
+}
+.n2:hover{
+    background-color:white;
+    color:black;
+    cursor: pointer;
+    translate:0px -10px 15px;   
+}
+.n3:hover{
+    background-color:white;
+    color:black;
+    cursor: pointer;
+    translate:0px -10px 15px;   
+}
+.m{
+    border: 1px solid rgb(249, 247, 247);
+    width: 1200px;
+    height:500px;
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+.n1{
+    border: 1px solid white;
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    font-size: 22px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 2px grey;
+}
+.n2{
+    border: 1px solid white;
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    font-size: 22px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 2px grey;
+}
+.n3{
+    border: 1px solid white;
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    font-size: 22px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 2px grey;
+}
+.o{
+    font-size: 22px;
+    border-radius: 40px;
+    padding: 15px;
+    background-color: rgba(0, 153, 224, 0.874);
+}
+.o:hover{
+    color: rgba(0, 153, 224, 0.874);
+}
+.p{
+    text-decoration: none;
+    color: white;
+}
+.p:hover{
+    color: rgba(0, 153, 224, 0.874);
+}
+.q{
+    border: 1px solid rgb(91, 91, 91);
+    width: 1400px;
+    height:700px;
+    background-color: rgb(249, 247, 247);
+    box-shadow: 0px 1px 8px grey;
+    position: static;
+    padding-top: 30px;
+}
+.x{
+    border: 1px solid white;
+    width: 1530px;
+    height: 750px;
+}
+.r{
+    font-size: xxx-large;
+    color: rgb(76, 74, 74) ;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 100px;
+}
+.s{
+    padding: 20px;
+    border-radius: 30px;
+}
+.s:hover{
+    background-color:white;
+    color:black;
+    cursor: pointer;
+    translate:0px -10px 15px;   
+}
+.t{
+    text-decoration: none;
+    color:  rgba(0, 153, 224, 0.874);
+    font-size: 22px;
+}
+.z{
+    box-shadow: 0px 1px 20px grey;
+    width:1530px;
+    height: 100px;
+}
